@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Team 1 Foods | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo"><h2>Team 1 Foods</h2></div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="menu.html" class="nav-link"><i class="fas fa-utensils"></i> Menu</a></li>
+        <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="services.html" class="nav-link"><i class="fas fa-concierge-bell"></i> Services</a></li>
+        
+        <li class="cart-icon" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-left">
+        <img src="logo.png" alt="Logo" class="logo-img">
+        <h1>Welcome to Team 1 Foods</h1>
+        <p><em>“Taste of Tradition, Straight from Our Kitchen to Your Home”</em></p>
+        <p>100% Organic • Pure Vegetarian • Authentic Gudlavalleru Flavors</p>
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn-primary"><i class="fas fa-utensils"></i> Explore Menu</a>
+          <a href="https://wa.me/919392404467?text=Hello%20Vigna%20Sai%20Home%20Foods,%20I%20would%20like%20to%20order." class="btn-secondary"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section"><h3>Team 1  Foods</h3><p>Authentic taste with pure ingredients.</p></div>
+        <div class="footer-section"><h4>Contact Info</h4><p><i class="fas fa-phone"></i> +91 93924 04467</p></div>
+      </div>
+      <div class="footer-bottom">&copy; 2007 Team 1 Foods</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919392404467?text=Hello%20Vigna%20Sai%20Home%20Foods,%20I%20would%20like%20to%20place%20an%20order." class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+  <script src="java.js"></script>
+</body>
+</html>
+

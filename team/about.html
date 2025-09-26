@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Team 1 Foods</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo"><h2>Team 1 Foods</h2></div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link ">Menu</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        
+        <li class="cart-icon" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="container about" style="padding: 100px 20px 40px;">
+    <h2 class="section-title">About Team 1 Foods</h2>
+    <p style="max-width:800px; margin:0 auto 20px; font-size:1.1rem; color:#555; text-align:center;">
+      <strong>Team 1 Foods</strong> was born with a simple mission:  
+      to bring <em>the authentic flavors of home</em> to every plate.  
+      We believe food is more than just taste — it’s tradition, love, and culture passed down through generations.
+    </p>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:30px; align-items:center; margin-top:40px;">
+      <!-- Left: Story -->
+      <div>
+        <h3 style="color:#ff6b35; margin-bottom:15px;">Our Story</h3>
+        <p style="margin-bottom:15px;">
+          From grandma’s secret sweet recipes to age-old pickle making traditions, we started Team 1 Foods to share these 
+          timeless tastes with the world. Every laddu, every pickle jar, every bite is prepared just the way it’s made at home — 
+          with <strong>pure ingredients, no shortcuts, and lots of love</strong>.
+        </p>
+        <p style="margin-bottom:15px;">
+          Based in <strong>Gudlavalleru</strong>, we proudly serve families and food lovers who crave authentic, 
+          healthy, and home-style cooking.
+        </p>
+        <p><em>“We don’t just cook food, we serve memories.”</em></p>
+      </div>
+
+      <!-- Right: Image -->
+      <div style="text-align:center;">
+        <img src="logo.png" alt="Team 1 Foods" style="max-width:300px; border-radius:50%; box-shadow:0 6px 18px rgba(0,0,0,0.25);">
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:50px;">
+      <a href="menu.html" class="btn-primary"><i class="fas fa-utensils"></i> Explore Our Menu</a>
+      <a href="services.html" class="btn-secondary"><i class="fas fa-concierge-bell"></i> View Our Services</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section"><h3>Team 1 Foods</h3><p>Authentic taste, crafted with love & purity.</p></div>
+        <div class="footer-section"><h4>Contact Info</h4><p><i class="fas fa-phone"></i> +91 93924 04467</p></div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 Team 1 Foods</div>
+    </div>
+  </footer>
+<script src="java.js"></script>
+</body>
+</html>

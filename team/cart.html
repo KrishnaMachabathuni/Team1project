@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | Team 1 Foods</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo"><h2>Team 1 Foods</h2></div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link active">Menu</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="cart.html" class="cart-icon" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cart / Checkout Page -->
+  <section id="checkoutPage" style="padding-top:100px;">
+    <div class="wrap">
+      <!-- Left: Order Summary -->
+      <div class="card">
+        <h1>Your Cart</h1>
+        <div id="cartList" class="cart-list"></div>
+        <div class="summary" style="margin-top:12px">
+          <div style="display:flex;justify-content:space-between"><div class="muted">Subtotal</div><div id="subtotal">₹0.00</div></div>
+          <div style="display:flex;justify-content:space-between"><div class="muted">Delivery</div><div id="delivery">₹0.00</div></div>
+          <div style="display:flex;justify-content:space-between;font-weight:800;margin-top:8px"><div>Total</div><div id="total">₹0.00</div></div>
+        </div>
+
+        <div style="height:12px"></div>
+        <div style="display:grid;gap:8px">
+          <input id="custName" type="text" placeholder="Your name" />
+          <input id="custPhone" type="tel" placeholder="Phone (10 digits)" />
+          <textarea id="custAddr" rows="3" placeholder="Delivery address"></textarea>
+        </div>
+      </div>
+
+      <!-- Right: Payment Box -->
+      <div class="card qrbox">
+        <div style="width:100%;display:flex;justify-content:space-between;align-items:center">
+          <div><strong>Pay with UPI</strong><div style="font-size:13px;color:#666">Scan the QR or open UPI app via link</div></div>
+        </div>
+        <div id="qrcode" aria-hidden="true"></div>
+        <div style="width:100%;margin-top:8px">
+          <div class="controls" style="margin-bottom:8px">
+            <button id="copyLink" class="btn btn-outline"><i class="fas fa-link"></i> Copy UPI Link</button>
+            <button id="downloadQR" class="btn btn-primary"><i class="fas fa-download"></i> Download QR</button>
+          </div>
+          <input id="upiLink" type="text" readonly style="width:100%;padding:8px;border-radius:8px;border:1px solid #eee" />
+        </div>
+        <div style="width:100%;display:flex;flex-direction:column;gap:8px;margin-top:12px">
+          <button id="confirmBtn" class="btn btn-primary"><i class="fab fa-whatsapp"></i> I have paid — Confirm & Send</button>
+          <a href="menu.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section"><h3>Team 1 Foods</h3><p>Authentic taste with pure ingredients.</p></div>
+        <div class="footer-section"><h4>Contact Info</h4><p><i class="fas fa-phone"></i> +91 93924 04467</p></div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 Team 1 Foods</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    // Render cart into dedicated cart page
+    window.addEventListener("DOMContentLoaded", () => {
+      if (cart.length === 0) {
+        document.getElementById("cartList").innerHTML = "<p>Your cart is empty. <a href='menu.html'>Go to Menu</a></p>";
+        return;
+      }
+      goToCheckout(); // use existing checkout logic
+    });
+  </script>
+  <script src="java.js"></script>
+</body>
+</html>
